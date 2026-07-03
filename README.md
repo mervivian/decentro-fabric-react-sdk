@@ -52,7 +52,7 @@ Welcome to the **Decentro Fabric React SDK**! This React SDK allows you to seaml
 
 ## License
 
-This SDK is closed-source and proprietary. Please refer to the [LICENSE.md](LICENSE.md) file for licensing details.
+This SDK is closed-source and proprietary. Please refer to the [LICENSE](LICENSE) file for licensing details.
 
 ---
 
